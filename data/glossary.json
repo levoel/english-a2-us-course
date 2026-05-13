@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "cefr",
+      "name": "CEFR & уровни",
+      "terms": [
+        {
+          "term": "CEFR",
+          "termEn": "Common European Framework of Reference for Languages",
+          "definition": "Международный стандарт описания владения иностранным языком. Шесть уровней: A1, A2, B1, B2, C1, C2. Используется Cambridge English, Pearson, IELTS-эквиваленты, Council of Europe.",
+          "relatedLessons": []
+        },
+        {
+          "term": "A2 (Pre-Intermediate)",
+          "termEn": "A2 — Elementary / Pre-Intermediate",
+          "definition": "Уровень элементарного владения. Понимаешь и используешь часто употребляемые выражения, связанные с непосредственными областями (семья, покупки, работа, окружение). Можешь общаться в рутинных ситуациях. ~1500 productive words.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Can-do statement",
+          "termEn": "Can-do statement",
+          "definition": "Описание конкретного речевого умения на данном уровне (например: «I can ask for directions and understand simple replies»). CEFR построен из ~400 can-do statements. Cambridge и Pearson используют их для построения программ.",
+          "relatedLessons": []
+        }
+      ]
+    },
+    {
+      "id": "phonetics",
+      "name": "Фонетика",
+      "terms": [
+        {
+          "term": "Rhotic R",
+          "termEn": "Rhotic /r/",
+          "definition": "Произнесение звука /r/ в любых позициях, включая после гласной (car, mother, bird). Главное произносительное отличие General American от Received Pronunciation (BrE).",
+          "relatedLessons": []
+        },
+        {
+          "term": "Flap T",
+          "termEn": "Flap T / intervocalic alveolar tap",
+          "definition": "Особенность General American: /t/ и /d/ между гласными в безударной позиции произносятся как быстрый /ɾ/ (похож на русское «д»). water → 'wadder', better → 'bedder', city → 'siddy'.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Schwa",
+          "termEn": "Schwa /ə/",
+          "definition": "Самый частый звук английского языка. Нейтральный безударный гласный, в который редуцируется большинство безударных слогов. banana /bəˈnænə/, computer /kəmˈpjuːtər/.",
+          "relatedLessons": []
+        },
+        {
+          "term": "IPA",
+          "termEn": "International Phonetic Alphabet",
+          "definition": "Международный фонетический алфавит. Универсальная нотация для звуков любого языка. /θ/ /ð/ /æ/ /ʃ/ /ə/ — все из IPA.",
+          "relatedLessons": []
+        }
+      ]
+    },
+    {
+      "id": "grammar-terms",
+      "name": "Grammar terms",
+      "terms": [
+        {
+          "term": "Tense",
+          "termEn": "Tense",
+          "definition": "Грамматическое время глагола. В английском — 12 базовых форм (3 времени × 4 аспекта). На A2 проходим 8: Present/Past Simple/Continuous, Present Perfect, future will/be going to.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Modal verb",
+          "termEn": "Modal verb",
+          "definition": "Служебный глагол, выражающий возможность, обязанность, разрешение, совет: can, could, must, should, may, might, would, will, shall.",
+          "relatedLessons": []
+        },
+        {
+          "term": "Conditional",
+          "termEn": "Conditional sentence",
+          "definition": "Предложение с условием: zero (общие истины), first (реальное будущее), second (нереальное настоящее), third (нереальное прошлое). На A2 — zero и first.",
+          "relatedLessons": []
+        }
+      ]
+    },
+    {
+      "id": "ame-bre",
+      "name": "AmE vs BrE",
+      "terms": [
+        {
+          "term": "AmE",
+          "termEn": "American English",
+          "definition": "Американский английский. Стандарт — General American. Особенности: rhotic R, flap T, gotten, do you have, MM/DD/YYYY, апартмент/elevator/subway/gas/trunk.",
+          "relatedLessons": []
+        },
+        {
+          "term": "BrE",
+          "termEn": "British English",
+          "definition": "Британский английский. Стандарт — RP (Received Pronunciation). Non-rhotic, без flap T, got (не gotten), have you got, DD/MM/YYYY, flat/lift/underground/petrol/boot.",
+          "relatedLessons": []
+        }
+      ]
+    }
+  ]
+}

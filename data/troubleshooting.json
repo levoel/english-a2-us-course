@@ -1,0 +1,112 @@
+{
+  "title": "Troubleshooting English (US) — A2",
+  "description": "Типичные ошибки и заблуждения учеников на уровне A2. Диагностика, причины, пошаговые решения. Используйте фильтры для поиска по грани языка или категории ошибки.",
+  "filters": {
+    "primary": {
+      "label": "Грань языка",
+      "field": "domain",
+      "options": [
+        { "id": "grammar", "label": "Grammar", "icon": "book", "color": "blue" },
+        { "id": "vocabulary", "label": "Vocabulary", "icon": "tag", "color": "green" },
+        { "id": "pronunciation", "label": "Pronunciation", "icon": "wave", "color": "purple" },
+        { "id": "spelling", "label": "Spelling", "icon": "document", "color": "amber" },
+        { "id": "culture", "label": "Culture & register", "icon": "compass", "color": "rose" }
+      ]
+    },
+    "secondary": {
+      "label": "Тип ошибки",
+      "field": "category",
+      "options": [
+        { "id": "calque", "label": "Калька с русского", "icon": "tag", "color": "cyan" },
+        { "id": "false-friend", "label": "False friend", "icon": "tag", "color": "orange" },
+        { "id": "preposition", "label": "Предлог", "icon": "tag", "color": "teal" },
+        { "id": "article", "label": "Артикль", "icon": "tag", "color": "indigo" },
+        { "id": "word-order", "label": "Порядок слов", "icon": "tag", "color": "gray" },
+        { "id": "phoneme", "label": "Звук", "icon": "wave", "color": "purple" },
+        { "id": "stress", "label": "Ударение", "icon": "wave", "color": "rose" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "errorMessage": "I am student",
+      "domain": "grammar",
+      "category": "article",
+      "symptoms": [
+        "Artikel a/an пропущен с countable singular professions",
+        "Студент говорит \"I am engineer\", \"He is doctor\""
+      ],
+      "cause": "В русском нет артиклей, поэтому при назывании профессии артикль интуитивно опускается. В английском перед профессией в singular countable используется a/an: 'I am a student', 'She is an engineer'.",
+      "solution": [
+        "Запомните правило: профессия + единственное число = a/an. Множественное — без артикля: 'They are engineers'.",
+        "Если профессия начинается с гласного звука — an: 'an engineer', 'an architect'. С согласного — a: 'a doctor', 'a nurse'.",
+        "Уникальная роль (single position в организации) часто the: 'She is the CEO'."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "I have 25 years",
+      "domain": "grammar",
+      "category": "calque",
+      "symptoms": [
+        "Студент использует have для возраста",
+        "\"He has 30 years\" вместо \"He is 30\""
+      ],
+      "cause": "В русском (и романских языках) возраст выражается через 'иметь N лет'. В английском возраст — это состояние субъекта, выражается через be: 'I am 25 (years old)'.",
+      "solution": [
+        "Используйте формулу: subject + am/is/are + N + (years old). 'I am 25 years old' или сокращённо 'I'm 25'.",
+        "Years old можно опустить в неформальной речи: 'How old are you?' — 'I'm 25'.",
+        "Никогда: have years."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "I depend FROM my parents",
+      "domain": "grammar",
+      "category": "preposition",
+      "symptoms": [
+        "Использование from вместо on с глаголом depend"
+      ],
+      "cause": "Русский предлог 'от' калькируется как 'from'. Но depend в английском требует on: 'depend on something/somebody'.",
+      "solution": [
+        "Запомните: depend ON.",
+        "Списком: depend on, rely on, count on, insist on (все 'on').",
+        "Также: married TO (не with), different FROM (иногда than в US, но не of), good AT (не in)."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "I can't pronounce TH (think → 'sink')",
+      "domain": "pronunciation",
+      "category": "phoneme",
+      "symptoms": [
+        "Замена /θ/ и /ð/ на /s/ /z/ /t/ /d/",
+        "'think' звучит как 'sink' или 'tink'",
+        "'this' звучит как 'zis' или 'dis'"
+      ],
+      "cause": "В русском нет звуков /θ/ и /ð/. Артикуляционно — это межзубные щелевые: язык между зубами, воздух проходит между языком и верхними зубами.",
+      "solution": [
+        "Положите кончик языка между передними зубами, не зажимая. Подуйте — получится /θ/ (глухой, как в think).",
+        "Тот же артикуляционный жест с голосом — /ð/ (звонкий, как в this, that).",
+        "Тренировка: think, three, thank, thirty, thousand / this, that, these, those, the, mother, brother.",
+        "В словах с /ðz/ (clothes, breathes) допустимо упростить до /ðz/ или даже /z/ — это норма даже у носителей."
+      ],
+      "relatedLessons": []
+    },
+    {
+      "errorMessage": "How do you call this?",
+      "domain": "vocabulary",
+      "category": "calque",
+      "symptoms": [
+        "\"How do you call this in English?\" — буквальный перевод 'Как это называется?'"
+      ],
+      "cause": "Калька с русского. В английском вопрос строится через what + call: 'What do you call this?' или 'What's this called?'",
+      "solution": [
+        "Используйте: 'What do you call this?' / 'What's this called?'",
+        "Если хочется узнать перевод: 'How do you say [Russian word] in English?'",
+        "Ответ собеседника: 'It's called X' или 'We call it X'."
+      ],
+      "relatedLessons": []
+    }
+  ]
+}
